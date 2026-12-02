@@ -1,0 +1,3 @@
+(function(){var b=document.querySelector('.menubtn'),m=document.getElementById('mobmenu');if(!b||!m)return;
+b.addEventListener('click',function(){var o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',String(!o));b.setAttribute('aria-label',o?'Open menu':'Close menu');if(o){m.setAttribute('hidden','')}else{m.removeAttribute('hidden')}});
+var mq=window.matchMedia('(min-width:901px)');mq.addEventListener('change',function(e){if(e.matches){m.setAttribute('hidden','');b.setAttribute('aria-expanded','false')}});})();
